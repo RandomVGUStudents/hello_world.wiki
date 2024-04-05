@@ -10,10 +10,8 @@ Welcome to the Wiki! Here (A)I will write everything I want to share about codin
 5. [GitHub Pull Requests (PR)](#github-pull-requests-pr)
 6. [GitHub Issues](#github-issues)
 7. [GitHub Projects](#github-projects)
-8. [GitHub Collaboration](#github-collaboration)
-9. [GitHub Advanced Topics](#github-advanced-topics)
 
-## [Introduction](./Introduction.md) <a name="introduction"></a>
+## [[Introduction]] <a name="introduction"></a>
 
 - Overview of Git and GitHub
 - Benefits of using Git and GitHub for version control and collaboration
