@@ -30,15 +30,15 @@ Welcome to the Wiki! Here (A)I will write everything I want to share about codin
 - Cloning a repository to your local machine
 - Forking a repository
 
-## [[GitHub Pull Requests (PR)]] <a name="github-pull-requests-pr"></a>
+## [[GitHub Pull Requests (PR)|Pull-Requests]] <a name="github-pull-requests-pr"></a>
 
 - Creating a pull request
 
-## [[GitHub Issues]] <a name="github-issues"></a>
+## [[GitHub Issues|Issues]] <a name="github-issues"></a>
 
 - Creating and managing issues
 
-## [[GitHub Projects]] <a name="github-projects"></a>
+## [[GitHub Projects|Projects]] <a name="github-projects"></a>
 
 - Organizing issues and tasks within a project
 - Using project boards to track progress
